@@ -9,7 +9,6 @@ or click this link https://www.programiz.com/online-compiler/6hbS1vr5Wqxu3
 ---AI POWERED UTILITY BILLING SYSTEM (C Version) ---
 
 Enter Previous Meter Reading: 100
-
 Enter Current Meter Reading: 150
 
 ================================
