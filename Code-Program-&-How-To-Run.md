@@ -9,17 +9,27 @@ or click this link https://www.programiz.com/online-compiler/6hbS1vr5Wqxu3
 ---AI POWERED UTILITY BILLING SYSTEM (C Version) ---
 
 Enter Previous Meter Reading: 100
+
 Enter Current Meter Reading: 150
 
 ================================
+
        OFFICIAL INVOICE
+
 ==============================
+
 Units Consumed: 50.00 kWh
+
 Base Amount:    Ksh 790.00
+
 VAT (16%):      Ksh 126.40
+
 ------------------------------
+
 TOTAL PAYABLE:  Ksh 916.40
+
 ==============================
+
 📌 Future Improvements
 Add customer database
 Add usage prediction (AI/ML)
