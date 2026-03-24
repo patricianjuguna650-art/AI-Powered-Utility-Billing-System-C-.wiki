@@ -22,11 +22,7 @@ Add customer database
 Add usage prediction (AI/ML)
 Integrate graphical interface
 Store billing history
-💻 📄 3. Your Code (Keep As Is)
 
-Save your exact code in:
-
-📄 billing_system.c
 
 #include <stdio.h>
 
